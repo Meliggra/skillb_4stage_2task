@@ -1,0 +1,185 @@
+.page-content {
+  padding: 40px 0 120px;
+  color: #1d252d;
+}
+
+p {
+  display: inline-block;
+}
+
+ul {
+  display: inline-block;
+  list-style: none;
+}
+
+.page-content__title {
+  font-size: 60px;
+  line-height: 60px;
+  font-weight: 200;
+  max-width: 840px;
+  margin: 0 auto 60px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.cards__left {
+  display: inline-block;
+  width: 600px;
+  margin-right: 30px;
+}
+
+.cards__right {
+  float: right;
+  width: 600px;
+}
+
+.card {
+  position: relative;
+  box-sizing: border-box;
+  position: relative;
+  display: inline-block;
+  flex-direction: column;
+  align-items: left;
+  width: 600px;
+  height: 460px;
+  padding: 30px;
+  margin: 15px;
+  background-color: #f2f3ee;
+  border-radius: 20px;
+}
+
+.card__position {
+  font-family: "IBMPlexSans";
+  font-weight: 300;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0%;
+  margin: 0px;
+}
+
+.card__description {
+  display: inline-block;
+  font-family: "IBMPlexSans";
+  font-weight: 300;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 22px;
+  letter-spacing: 0%;
+  margin: 0px;
+  width: 290px;
+  height: auto;
+}
+
+.card__post-description {
+  font-family: "IBMPlexSans";
+  font-weight: 300;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0%;
+  margin: 0px;
+  margin-top: 20px;
+  width: 290px;
+  height: 40px;
+  text-align: right;
+}
+
+.card__name {
+  font-family: "IBMPlexSans";
+  font-weight: 300;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 30px;
+  letter-spacing: 4%;
+  text-transform: uppercase;
+  letter-spacing: 4%;
+  margin-top: 5px;
+  margin-bottom: 20px;
+}
+
+.card__photo {
+  float: left;
+  border-radius: 12px;
+  width: 220px;
+  height: 330px;
+  margin-right: 30px;
+}
+
+.card__white-button {
+  position: absolute;
+  display: inline-block;
+  width: 140px;
+  height: 30px;
+  opacity: 1;
+  border-radius: 40px;
+  font-family: "IBMPlexSans";
+  font-weight: 300;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #1d252d;
+  right: 180px;
+  bottom: 30px;
+}
+
+.card__gray-button {
+  position: absolute;
+  display: inline-block;
+  width: 140px;
+  height: 30px;
+  border-radius: 40px;
+  font-family: "IBMPlexSans";
+  font-weight: 300;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #1d252d;
+  background-color: #d6d2c4;
+  box-sizing: border-box;
+  right: 30px;
+  bottom: 30px;
+}
+
+.card__gray-button p {
+  margin: 0;
+  padding: 6px;
+}
+
+.card__white-button p {
+  margin: 0;
+  padding: 6px;
+}
+
+.card__description--center {
+  display: inline-block;
+  font-family: "IBMPlexSans";
+  font-weight: 300;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 22px;
+  letter-spacing: 0%;
+  margin: 0px;
+  width: 290px;
+  height: auto;
+  text-align: center;
+}
+
+.card__post-description--center {
+  display: inline-block;
+  font-family: "IBMPlexSans";
+  font-weight: 300;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0%;
+  margin: 0px;
+  margin-top: 20px;
+  width: 290px;
+  height: 40px;
+  text-align: center;
+}
